@@ -3,18 +3,6 @@
 ### The changelogs might have not recorded all changes but most.
 <img width="1000" height="563" alt="image" src="https://github.com/user-attachments/assets/1b2989cf-6734-4fe6-a4ba-1cdbd59d8991" /> <br>
 
-```text
-   ____ ____  _____ ____ ___ _____ ____    _____ ___   
-  / ___|  _ \| ____|  _ \_ _|_   _/ ___|  |_   _/ _ \  
- | |   | |_) |  _| | | | | |  | | \___ \    | || | | | 
- | |___|  _ <| |___| |_| | |  | |  ___) |   | || |_| | 
-  \____|_|_\_\_____|____/___|_|_|_|____/    |_| \___/  
- |  \/  |_ _| |/ /   / \  / ___|| | | | |/ /_ _| ____| 
- | |\/| || || ' /   / _ \ \___ \| | | | ' / | ||  _|   
- | |  | || || . \  / ___ \ ___) | |_| | . \ | || |___  
- |_|  |_|___|_|\_\/_/   \_\____/ \___/|_|\_\___|_____| 
-```
-
 total recorded changelogs:
 adds Mojang API skins but falling back to a different faster API
 -weather changer <br>
